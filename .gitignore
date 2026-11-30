@@ -1,0 +1,7 @@
+/client_tcp
+/client_udp
+/serveur_tcp
+/serveur_udp
+*.o
+*.exe
+.vscode/
